@@ -1,7 +1,7 @@
 ---
 hide:
 - navigation
----
+---7 995 679-70-92
 
 # Welcome to the PhoneInfoga documentation website
 
